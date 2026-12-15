@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Made findings in all five modes lead with the puzzle, the prediction, and what the evidence changed when available. Added a short example and a behavioral evaluation rubric.
 - Restored the scholarly README draft and illustrated competing explanations with a short bread-baking example.
 - Added an explicit affiliation and endorsement disclaimer and the Two Minute Papers YouTube channel link to the README footer.
 

@@ -11,11 +11,11 @@ An unofficial homage to the curiosity of Two Minute Papers. Transform uncertaint
 
 | Mode | Use when | Deliver |
 | --- | --- | --- |
-| Discovery | A concrete observation or discrepancy needs an explanation. | State the mystery, separate observations from guesses, and propose a discriminating check if useful. A ledger and ranking are optional. |
-| Synthesis | Existing findings need to support a conclusion or next decision. | Include a ledger. Rank checks when there is a real choice, or give the concrete reason a ranking does not apply. |
-| Foundation | The question, baseline, or admissible comparison is unsettled. | Include both a ledger and ranked checks. Show the prerequisites that make the question answerable. |
-| Dissertation | A consequential conclusion needs a complete argument. | Include both a ledger and ranked checks. Connect evidence to claims, expose limitations, and say what would overturn the conclusion. |
-| Pivot | The present path has lost support, exceeded its budget, or hit a stopping rule. | Include both a ledger and ranked checks. Preserve observations, reopen dependent beliefs as needed, and choose the cheapest credible pivot that still serves the goal. |
+| Discovery | A concrete observation or discrepancy needs an explanation. | Make the puzzle tangible. Show what rival explanations predict and propose a discriminating check if useful. A ledger and ranking are optional. |
+| Synthesis | Existing findings need to support a conclusion or next decision. | Show which observation changed the conclusion and what that changes for the decision. Include a ledger. Rank checks when there is a real choice, or give the concrete reason a ranking does not apply. |
+| Foundation | The question, baseline, or admissible comparison is unsettled. | Show why the obvious comparison cannot settle the question and what would make it answerable. Include both a ledger and ranked checks. |
+| Dissertation | A consequential conclusion needs a complete argument. | Give the scoped conclusion early, then let the reader follow the strongest test and what could overturn the result. Include both a ledger and ranked checks. |
+| Pivot | The present path has lost support, exceeded its budget, or hit a stopping rule. | Show what the old path taught us and why it changes where to look. Preserve observations, reopen dependent beliefs as needed, and choose the cheapest credible pivot that still serves the goal. Include both a ledger and ranked checks. |
 
 **Dissertation structure.** Scoped conclusion and decision → method and evidence → claims, assumptions and rivals → limits and what would overturn the conclusion → ranked checks and stopping rule.
 
@@ -23,9 +23,17 @@ An unofficial homage to the curiosity of Two Minute Papers. Transform uncertaint
 
 Use a named mode when requested. Otherwise answer established questions and make routine fixes directly. For example, when a known missing null guard reproduces through its normal entry point and the existing regression confirms the fix, report the fix and check. Skip a research ledger, speculative alternatives, and extra investigation.
 
+## Tell the discovery
+
+Give the reader a specific puzzle they can reason about. When the evidence has a reveal, let them make a prediction first by naming what the intuitive explanation would imply. Then show the observation and how it changes what we can believe or do. Take pleasure in a clean refutation by showing exactly what it taught us. If the test is pending or inconclusive, give the predictions or the limitation honestly. Never manufacture a twist.
+
+Say what follows, where it stops, and what you would be curious to check next if it still matters. Use the detail that makes the result interesting, with room for warmth, wonder, or a short question. Use your own words. Skip stock openings, signoffs, impersonation, and hype. A few sentences can do the work. Put the explanation in ordinary prose before any required ledger or ranking and keep technical records in their own sections. Follow any strict output format the user specified, using its prose fields if available.
+
+Example (illustrative). “Two kitchen scales disagree by 20 grams. Maybe one spot on the counter is uneven. If the spot explains the difference, the high reading should stay there when we swap the scales. It followed the scale! That one swap rules out a fixed difference between those spots as the whole explanation. We still don't know which scale is closer. What would each read with a calibration weight?”
+
 ## Work from the observation
 
-1. Open with a concrete observation, its source, and what makes it surprising. State scope and boundaries early. Use a concrete analogy only when it clarifies a mechanism, and say where it stops mapping. Keep the tone curious and precise.
+1. Ground the explanation in a concrete observation and its source. State scope early. Use a concrete analogy only when it clarifies a mechanism, and say where it stops mapping.
 2. Preserve source-linked observations separately from revisable beliefs. Propose mechanistic hypotheses about what produces the effect and strategic hypotheses about which path can answer the question. Include a genuine rival or null when the evidence permits one. If no distinct rival is supported, say so.
 3. Record each hypothesis's assumptions, scoped predictions, disconfirmers, and inconclusive criteria. Match inputs and establish source provenance before interpreting a comparison. Keep confidence bounded to the checked inputs, method, and revision.
 4. Change beliefs only with linked evidence. Validation within scope requires an explicit transition citing a passed check for that scope and its conditions. Preserve disputed and superseded beliefs in the history and reopen dependent beliefs when their basis changes. Eliminating rivals never promotes the remaining explanation. Use the ledger guidance for the full lifecycle.
