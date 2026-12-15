@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Rewrote the README as a worked investigation of the synthetic wave 241 discrepancy, with predictions, a bounded repeat, and links to the ledger and check-ranking guidance.
+
 ## 0.1.0
 
 - Added Discovery, Synthesis, Foundation, Dissertation and Pivot modes.
