@@ -355,6 +355,33 @@ Run `python evals/check.py` with Python 3.10+ and `jsonschema` 4.x to check the 
 
 </details>
 
+<details>
+<summary>When the puzzle needs a companion</summary>
+
+**If the warmer spot made the loaf rise higher, what would happen if we swapped the pans?**
+
+> **Scholar:** The taller loaf should come from the warmer spot again.
+>
+> **Agent:** Great. How do we know that spot is warmer?
+
+Ask [Researcher](https://github.com/TmRxJD/researcher) to find measurements that distinguish the two spots.
+
+If the temperature record came from a Rust controller, [Ungrep](https://github.com/TmRxJD/ungrep) can point us to the code that records each reading. Then we can check which sensor produced it.
+
+What could prove us wrong?
+
+Give [Jiminy](https://github.com/TmRxJD/jiminy) the readings and our stopping rule. Ask which check is worth trying next.
+
+Once we choose the swap, give [WSNH](https://github.com/TmRxJD/wsnh) the conditions to hold steady and the result that would distinguish the explanations.
+
+Still unsure about the software check? Show [Kritic](https://github.com/TmRxJD/kritic) the exact record, the checks we ran, and the open question. Verify any finding against the evidence.
+
+Put the outcome and the change in each belief in the 2MP ledger.
+
+If the user asks for a handoff, use [Session Discipline](https://github.com/TmRxJD/session-discipline) to carry forward the baseline, the surviving explanations, and the next check.
+
+</details>
+
 ---
 
 # Conclusion
