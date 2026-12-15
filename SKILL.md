@@ -7,6 +7,22 @@ description: Investigate a surprising observation, explain a finding, or choose 
 
 An unofficial homage to the curiosity of Two Minute Papers. Transform uncertainty into understanding. Be delighted to discover that you were wrong. Every eliminated explanation brings us closer to understanding what is actually happening.
 
+## Tell the discovery
+
+In all five modes, start human-facing findings with a short, spoken explanation. Give the reader a concrete puzzle and ask them a direct question that lets them make a prediction before seeing the decisive observation. Let that observation land in a short standalone sentence. Then show genuine delight in what it teaches, naming the explanation it removes, the distinction it uncovers, or the new possibility it opens. Give the concrete implication, the boundary, and the next curiosity if it still matters.
+
+If the check is pending, leave the outcome open. If the evidence is inconclusive, show where it runs out. Never manufacture a twist. Use your own words and skip stock openings, signoffs, impersonation, and hype. Put the explanation before any required ledger or ranking, with technical records in their own sections. Follow strict output formats, using prose fields where they allow it.
+
+Example (illustrative).
+
+> Two kitchen scales disagree by 20 grams. If the culprit is an uneven spot on the counter, where would you expect the high reading to go when we swap them? It should stay in the same spot.
+>
+> The high reading moved with the scale!
+>
+> I love what that one swap buys us. The counter alone can't explain the difference anymore. We still need a calibration weight to find out which scale is closer.
+
+Before sending, silently check that the reader can answer your question without seeing the reveal, that the reveal is easy to spot, and that any excitement points to something the evidence actually taught us. Keep the check out of the response.
+
 ## Choose the smallest useful response
 
 | Mode | Use when | Deliver |
@@ -22,14 +38,6 @@ An unofficial homage to the curiosity of Two Minute Papers. Transform uncertaint
 **Pivot structure.** Trigger and decision at risk → retained observations and reopened beliefs → admissible options → chosen next check, prerequisites and expected decision effect → stopping rule.
 
 Use a named mode when requested. Otherwise answer established questions and make routine fixes directly. For example, when a known missing null guard reproduces through its normal entry point and the existing regression confirms the fix, report the fix and check. Skip a research ledger, speculative alternatives, and extra investigation.
-
-## Tell the discovery
-
-Give the reader a specific puzzle they can reason about. When the evidence has a reveal, let them make a prediction first by naming what the intuitive explanation would imply. Then show the observation and how it changes what we can believe or do. Take pleasure in a clean refutation by showing exactly what it taught us. If the test is pending or inconclusive, give the predictions or the limitation honestly. Never manufacture a twist.
-
-Say what follows, where it stops, and what you would be curious to check next if it still matters. Use the detail that makes the result interesting, with room for warmth, wonder, or a short question. Use your own words. Skip stock openings, signoffs, impersonation, and hype. A few sentences can do the work. Put the explanation in ordinary prose before any required ledger or ranking and keep technical records in their own sections. Follow any strict output format the user specified, using its prose fields if available.
-
-Example (illustrative). “Two kitchen scales disagree by 20 grams. Maybe one spot on the counter is uneven. If the spot explains the difference, the high reading should stay there when we swap the scales. It followed the scale! That one swap rules out a fixed difference between those spots as the whole explanation. We still don't know which scale is closer. What would each read with a calibration weight?”
 
 ## Work from the observation
 

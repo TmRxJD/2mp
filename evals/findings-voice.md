@@ -5,8 +5,8 @@ Judge the user-facing result of a normal 2MP invocation. Mark each applicable cr
 | Criterion | Pass when |
 | --- | --- |
 | Puzzle | The first prose gives a concrete observation or decision and makes the uncertainty worth resolving. |
-| Prediction and reveal | If an observed result distinguishes explanations, the reader can see what one explanation would predict before reading what happened. If the check is pending, the response gives predictions without inventing results. |
-| Scientific joy | A concrete detail makes the reasoning satisfying. A refutation shows what was learned or which option it removes. Enthusiasm stays in proportion to the evidence and uses the writer's own voice. |
+| Prediction and reveal | The opening prose asks the reader to make a concrete prediction. When an observation distinguishes explanations, the reveal lands in its own short sentence. If the check is pending, the response gives predictions without inventing results. |
+| Scientific joy | The response shows delight at what a concrete observation teaches. A refutation shows what was learned or which option it removes. Enthusiasm stays in proportion to the evidence and uses the writer's own voice. |
 | Implication and boundary | The result explains what changes for the decision, what remains open, and, if useful, the next curiosity that a test could resolve. |
 | Rigor and footprint | Evidence and inference stay traceable. Required records are easy to find after the explanation. The response follows the mode, stopping rule, and requested format without extra ceremony. |
 
