@@ -1,4 +1,4 @@
-# 2MP
+# 2MP — Two Minute Papers
 
 ## Transform Uncertainty Into Understanding
 

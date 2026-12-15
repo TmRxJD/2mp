@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Updated the README title to showcase the skill's tagline.
+
 - Added an optional README exchange showing how companion tools can help test an explanation and carry the evidence forward.
 
 - Made findings in all five modes lead with the puzzle, the prediction, and what the evidence changed when available. Added a short example and a behavioral evaluation rubric.
