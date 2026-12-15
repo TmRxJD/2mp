@@ -341,7 +341,27 @@ I don't know what will.
 <details>
 <summary>Install, try, and test 2MP</summary>
 
-Add this repository's root as the `2mp` skill directory in an Agent Skills-compatible host. See the [skill instructions](SKILL.md) for setup and usage.
+1. Pick the install folder for your host. Here `~` means your home folder on Linux and your user profile folder on Windows.
+
+   | Host | Install folder | Verify in a new session |
+   | --- | --- | --- |
+   | [Codex](https://learn.chatgpt.com/docs/build-skills) | `~/.agents/skills/2mp` | Find `2mp` in `/skills` or type `$2mp`. |
+   | [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills/2mp` | Find `2mp` in `/skills` or type `/2mp`. |
+   | [Hermes](https://hermesagent.com/docs/user-guide/features/skills) | `<active Hermes home>/skills/2mp` | Check `hermes skills list`, then type `/2mp` in chat. |
+
+   The [Hermes home](https://hermesagent.com/docs/user-guide/profiles) is usually `~/.hermes` for the default profile or `~/.hermes/profiles/<profile>` for a named profile. Use the profile's actual `HERMES_HOME` if customized. For a named profile, check with `hermes -p <profile> skills list`. If Hermes runs in WSL, use its Linux home.
+
+2. Create the parent `skills` folder if needed. If the skill is already installed, keep your existing copy. For a fresh install, run this in your terminal and replace `INSTALL_FOLDER` with the full path from the table.
+
+   ```sh
+   git clone --branch main https://github.com/TmRxJD/2mp.git "INSTALL_FOLDER"
+   ```
+
+   You can also [download the repository as a ZIP](https://github.com/TmRxJD/2mp/archive/refs/heads/main.zip). Extract the repository contents directly into the install folder so `SKILL.md` sits directly in `skills/2mp/`. Keep `references/`, `templates/`, `schemas/`, and `evals/` together with `SKILL.md`.
+
+3. Open a new session in the same host or profile and check the skill using the table.
+
+To update an unmodified clone of this repository, run `git pull --ff-only origin main` from the installed folder. For a ZIP install or a customized copy, download the new version into a separate folder, compare the files, and merge any changes you want to keep.
 
 > Use $2mp in Discovery mode. Suggest one cheap test to find out why one loaf rose higher.
 
@@ -424,7 +444,7 @@ And that, fellow scholars, is what this is all about.
 
 *Success is measured by how much less wrong we are than we were yesterday.*
 
-**And as always, thank you for watching.**
+**What a time to be alive!**
 
 ---
 

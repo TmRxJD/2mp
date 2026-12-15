@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Documented installation, verification, and updates for Codex, Claude Code, and Hermes. Updated the README signoff.
+
 - Updated the README title to showcase the skill's tagline.
 
 - Added an optional README exchange showing how companion tools can help test an explanation and carry the evidence forward.
