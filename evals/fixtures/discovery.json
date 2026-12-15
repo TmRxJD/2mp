@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "mode": "discovery",
+  "question": "Why did the second import finish sooner?",
+  "scope": "The two recorded imports",
+  "stopping_rule": "Stop once cache state can be compared or cannot be recovered.",
+  "decision": "The timing alone leaves the cause unresolved."
+}

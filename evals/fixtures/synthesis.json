@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "mode": "synthesis",
+  "question": "What explains the first divergence at wave 241?",
+  "scope": "Synthetic matched inputs and emitted enemies through wave 241.",
+  "ledger": {
+    "observations": [
+      {
+        "id": "E1",
+        "source": "Synthetic resolved inputs, spawn_seed",
+        "fact": "A used 31 and B used 38.",
+        "scope": "Effective spawn seed"
+      },
+      {
+        "id": "E2",
+        "source": "Synthetic matched trace, wave 241",
+        "fact": "With equal effective inputs the emitted sequence matches.",
+        "scope": "Matched capture through wave 241"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "kind": "mechanistic",
+        "claim": "The seed mismatch changes emitted order.",
+        "scope": "Through wave 241",
+        "predictions": [
+          "Matched inputs restore emitted order."
+        ],
+        "disconfirmers": [
+          "Difference persists under matched inputs."
+        ],
+        "inconclusive": "Pre-window state cannot be matched.",
+        "assumptions": [
+          "The capture reflects the emitted events from the comparison being described."
+        ]
+      },
+      {
+        "id": "H2",
+        "kind": "strategic",
+        "claim": "Visible settings suffice to select an engine check.",
+        "scope": "These two reports",
+        "predictions": [
+          "Reports show all material effective inputs."
+        ],
+        "disconfirmers": [
+          "A hidden material input differs."
+        ],
+        "inconclusive": "No resolved inputs are available.",
+        "assumptions": []
+      }
+    ],
+    "rival_basis": "A dispatch difference would predict persistence under matched inputs. The trace covers emitted order only.",
+    "transitions": [
+      {
+        "hypothesis": "H1",
+        "state": "newly_discovered",
+        "evidence": [
+          "E1"
+        ],
+        "reason": "The effective spawn seeds differ.",
+        "scope": "These two runs",
+        "confidence": "Low pending a control"
+      },
+      {
+        "hypothesis": "H2",
+        "state": "eliminated",
+        "evidence": [
+          "E1"
+        ],
+        "reason": "The visible settings hide a material difference.",
+        "scope": "These two reports",
+        "confidence": "High under the report contract"
+      },
+      {
+        "hypothesis": "H1",
+        "state": "supported",
+        "evidence": [
+          "E1",
+          "E2"
+        ],
+        "reason": "The discrepancy disappears under matched inputs.",
+        "scope": "Through wave 241",
+        "confidence": "Supported for the captured sequence"
+      }
+    ]
+  },
+  "stopping_rule": "Stop when the matched window resolves the difference or a prerequisite prevents a valid comparison.",
+  "decision": "The emitted sequence matches in the bounded window. Later waves and earnings remain undetermined.",
+  "ranking_omitted": "The initial comparison met the stopping rule and no further check affects this decision."
+}

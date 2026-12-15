@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "mode": "foundation",
+  "question": "What explains the first divergence at wave 241?",
+  "scope": "Synthetic matched inputs and emitted enemies through wave 241.",
+  "ledger": {
+    "observations": [
+      {
+        "id": "E1",
+        "source": "Synthetic resolved inputs, spawn_seed",
+        "fact": "A used 31 and B used 38.",
+        "scope": "Effective spawn seed"
+      },
+      {
+        "id": "E2",
+        "source": "Synthetic matched trace, wave 241",
+        "fact": "With equal effective inputs the emitted sequence matches.",
+        "scope": "Through wave 241",
+        "check": {
+          "outcome": "passed",
+          "conditions": [
+            "Both runs use the same effective seed.",
+            "Revision, pre-window state and other effective inputs match.",
+            "The capture reflects live events."
+          ]
+        }
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "kind": "mechanistic",
+        "claim": "The seed mismatch changes emitted order.",
+        "scope": "Through wave 241",
+        "predictions": [
+          "Matched inputs restore emitted order."
+        ],
+        "disconfirmers": [
+          "Difference persists under matched inputs."
+        ],
+        "inconclusive": "Pre-window state cannot be matched.",
+        "assumptions": [
+          "The capture reflects the emitted events from the comparison being described."
+        ]
+      },
+      {
+        "id": "H2",
+        "kind": "strategic",
+        "claim": "Visible settings suffice to select an engine check.",
+        "scope": "These two reports",
+        "predictions": [
+          "Reports show all material effective inputs."
+        ],
+        "disconfirmers": [
+          "A hidden material input differs."
+        ],
+        "inconclusive": "No resolved inputs are available.",
+        "assumptions": []
+      }
+    ],
+    "rival_basis": "A dispatch difference would predict persistence under matched inputs. The trace covers emitted order only.",
+    "transitions": [
+      {
+        "hypothesis": "H1",
+        "state": "newly_discovered",
+        "evidence": [
+          "E1"
+        ],
+        "reason": "The effective spawn seeds differ.",
+        "scope": "These two runs",
+        "confidence": "Low pending a control"
+      },
+      {
+        "hypothesis": "H2",
+        "state": "eliminated",
+        "evidence": [
+          "E1"
+        ],
+        "reason": "The visible settings hide a material difference.",
+        "scope": "These two reports",
+        "confidence": "High under the report contract"
+      },
+      {
+        "hypothesis": "H1",
+        "state": "validated_within_scope",
+        "evidence": [
+          "E1",
+          "E2"
+        ],
+        "reason": "The discrepancy disappears under matched inputs.",
+        "scope": "Through wave 241",
+        "confidence": "Validated for the captured sequence",
+        "check_evidence": "E2"
+      }
+    ]
+  },
+  "ranking": {
+    "decision": "Whether to trace engine behavior at wave 241",
+    "checks": [
+      {
+        "check": "Compare resolved inputs",
+        "prerequisites": "Both input captures",
+        "readiness": "ready",
+        "cost": "low",
+        "gain": "high",
+        "basis": "Existing files can establish fixture parity.",
+        "decision_effect": "A mismatch blocks engine interpretation."
+      },
+      {
+        "check": "Compare a matched window",
+        "prerequisites": "Matched state and inputs",
+        "readiness": "ready",
+        "cost": "medium",
+        "gain": "high",
+        "basis": "A bounded capture tests residual divergence.",
+        "decision_effect": "Trace the first differing event only if it remains."
+      }
+    ]
+  },
+  "stopping_rule": "Stop when the matched window resolves the difference or a prerequisite prevents a valid comparison.",
+  "decision": "The emitted sequence matches in the bounded window. Later waves and earnings remain undetermined."
+}
