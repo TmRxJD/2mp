@@ -100,8 +100,10 @@ The skill has no runtime dependencies. To verify the example ledgers, run `pytho
 
 </details>
 
-2MP is an unofficial, unaffiliated homage to [Two Minute Papers](https://www.youtube.com/@TwoMinutePapers) and the delight of seeing how they found out.
-
 We changed one number in a simulator and found a bug in the way we ask questions. How many other experiments have a hidden seed?
 
 And as always, thank you for watching.
+
+---
+
+2MP is an independent homage. It is neither affiliated with nor endorsed by Two Minute Papers. [Watch Two Minute Papers on YouTube](https://www.youtube.com/@TwoMinutePapers).

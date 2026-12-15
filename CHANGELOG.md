@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Rewrote the README as a worked investigation of the synthetic wave 241 discrepancy, with predictions, a bounded repeat, and links to the ledger and check-ranking guidance.
+- Added an explicit affiliation and endorsement disclaimer and the Two Minute Papers YouTube channel link to the README footer.
 
 ## 0.1.0
 
