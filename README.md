@@ -1,108 +1,403 @@
 # 2MP
 
-**Transform uncertainty into understanding.**
+## Transform Uncertainty Into Understanding
 
-Can we make a discrepancy disappear by changing exactly one number?
+### A Scholarly Synthesis and Theory Development Framework for Intelligent Agents
 
-Two simulator reports print the same loadout, mode, and tier. The runs agree until wave 241, when they disagree about a ranged-enemy spawn. The settings look identical. The enemies have apparently read a different script.
+---
 
-Before you look ahead, make a prediction. Would you open the spawn code first, or look for a number the reports forgot to print? And if you found such a number, what result would convince you it actually mattered?
+# Abstract
 
-## Abstract
+**Hold on to your papers, fellow scholars!**
 
-2MP is a theory-building skill for AI agents. Start with something surprising, work out what could produce it, and design a check that would give different answers under different explanations. Here we put two hypotheses to that test on one synthetic simulator discrepancy.
+Today, we are going to talk about something extraordinary.
 
-## 1. The missing number
+Not a new neural network.
 
-Start with the report itself. Call that observation **E1**. Both reports show the same loadout, mode, and tier. Neither prints the effective spawn seed. “The displayed settings match” fits on a line in the notebook. “The runs started with identical inputs” would need its own evidence.
+Not a breakthrough rendering technique.
 
-The resolved input dumps give us **E2**. Revision, state before the window, and the other effective settings match. Run A uses spawn seed **31**. Run B uses **38**. There it is! Two runs can wear the same label and make different decisions.
+Not an AI that can generate a video of a cat riding a bicycle while solving differential equations.
 
-A seed mismatch is now a strong mechanistic hypothesis, a claim about what produces the effect. We can make its prediction precise. Put 31 in B, hold the other effective inputs fixed, and the emitted enemy sequence should agree through wave 241. If the difference survives that control, the seed mismatch alone is insufficient. If we discover the captures are missing emitted events, the comparison is inconclusive.
+No.
 
-There is a real rival. Perhaps the runners dispatch events in a different order and a spawn rule sees a different encounter. That explanation predicts a remaining difference even after the effective inputs match. A trace of the first differing event would tell us where to look next. This is strong inference. Commit the rivals to different predictions before you look at the result.
+Today we are going to talk about a question that sounds deceptively simple:
 
-## 2. A small experiment with a satisfying result
+> How does an intelligent system know whether it actually understands something?
 
-Run B again with seed 31. Keep the revision, starting state, and other settings fixed. Compare the emitted types and their order in the same window.
+Because current agents can search.
 
-**They match through wave 241.** That is **E3**, the passing check. Changing one input made the observed discrepancy disappear. We can validate the seed explanation for the emitted sequence in that window under the recorded conditions. Within that scope, the dispatch rival is eliminated as the cause of the difference we observed. The experiment has room for different internal ordering that leaves the sequence untouched.
+They can retrieve.
 
-Now look back at your first prediction. We had a strategic hypothesis too, a claim about which approach could answer the question. If the report exposed every input that mattered, comparing reports could tell us when to open the engine. E2 broke that rule. We have a better first move for the next mystery.
+They can summarize.
 
-**Be delighted when reality proves you wrong.** You get to keep the evidence and spend less time on the next mystery.
+They can cite sources.
 
-## 3. The ledger remembers how we got here
+They can write plans.
 
-The [worked example](references/matched-input-simulator.md) keeps E1–E3 as source-linked observations. The seed explanation enters the ledger as **newly discovered** on E2. On E3, append **validated within scope** and link the passing check and its conditions. The dispatch explanation's elimination is a separate entry. If we had only eliminated dispatch, we'd still owe the seed explanation its experiment.
+And yet, when exploring unfamiliar territory, they often exhibit a curious behavior.
 
-What if tomorrow we learn the capture dropped an event? Append the new observation, invalidate the belief that depended on the capture, and reopen its dependent conclusions. The ledger lets us find the conclusions that need another look, even after we've forgotten the experiment.
+They confuse explanations with understanding.
+
+And what happens next?
+
+They become more and more convinced that they know what's going on.
+
+Sometimes they are right.
+
+Sometimes...
+
+they are spectacularly wrong.
+
+And this brings us to today's work.
+
+---
+
+# 1. Introduction
+
+Imagine a scientist.
+
+They observe a strange phenomenon.
+
+They develop a theory.
+
+The theory sounds convincing.
+
+Very convincing.
+
+So convincing, in fact, that they stop looking for alternatives.
+
+Now here's the problem.
+
+The universe does not care how convincing our theory sounds.
+
+And neither should our agents.
+
+This work proposes a new skill called **2MP**.
+
+A skill dedicated to one responsibility:
+
+Transforming uncertainty into understanding.
+
+Not certainty.
+
+Not confidence.
+
+Understanding.
+
+And those are very different things.
+
+---
+
+# 2. The Curious Case of Knowing Versus Understanding
+
+At first glance these seem identical.
+
+But are they?
+
+Suppose an agent observes:
+
+> We baked two loaves of bread. One rose twice as high as the other.
+
+This is knowledge.
+
+It was observed.
+
+It happened.
+
+Wonderful.
+
+Now suppose the agent says:
+
+> The taller loaf had more yeast.
+
+Ah.
+
+Now things become interesting.
+
+Because this statement was not observed.
+
+It was inferred.
+
+It may be correct.
+
+It may be incorrect.
+
+And most importantly:
+
+It belongs to an entirely different category.
+
+Knowledge answers:
+
+> What do we know?
+
+Understanding answers:
+
+> What might explain it?
+
+And the distinction between those two ideas turns out to be surprisingly important.
+
+---
+
+# 3. The Surprising Part
+
+Most systems implicitly follow this workflow:
+
+```text
+Observation → Explanation → Confidence
+```
+
+This seems reasonable.
+
+But scientific history is essentially one long story about why this is dangerous.
+
+2MP instead proposes:
+
+```text
+Observation → Knowledge → Understanding → Competing Hypotheses → Experiment → Updated Understanding
+```
+
+Notice something curious.
+
+The goal is not to prove ourselves right.
+
+The goal is to give reality every opportunity to prove us wrong.
+
+And if it succeeds?
+
+Wonderful!
+
+Because now we know something we didn't know before.
+
+---
+
+# 4. Research Beliefs
+
+Now this...
+
+this is where things start to get really interesting.
+
+2MP introduces a structure called a Research Belief.
+
+Not a fact.
+
+Not a conclusion.
+
+A belief.
+
+A carefully managed, evidence-tracked, revision-friendly belief.
+
+Conceptual example
+
+```yaml
+belief: Extra yeast made the taller loaf rise higher
+evidence: One loaf rose twice as high as the other
+status: untested
+```
+
+And unlike ordinary conclusions, these beliefs have lifecycles.
+
+They evolve.
+
+They grow stronger.
+
+They become weaker.
+
+Sometimes they die.
+
+Just like scientific theories.
+
+Which is exactly the point.
+
+---
+
+# 5. Strong Inference
+
+Now when humans investigate a mystery, we often ask:
+
+> What is the correct explanation?
+
+2MP asks a different question.
+
+> What are all the explanations that currently survive contact with reality?
+
+That is a much tougher standard.
+
+A theory should have:
+
+- assumptions
+- predictions
+- competing explanations
+- disconfirmation conditions
+
+And perhaps most importantly:
+
+a way to fail.
+
+Because if a theory cannot fail...
+
+it cannot learn.
+
+And now for a wonderfully cheap experiment. How much extra yeast did we put in the taller loaf? None. We split one batch of thoroughly mixed dough into two equal portions.
+
+Could one loaf have had a warmer spot to rise? Swap their positions in the next batch and see if the loaf in the warmer spot rises higher again.
+
+---
+
+# 6. The Uncertainty Ledger
+
+Now I have to admit, fellow scholars...
+
+this might be my favorite part.
+
+Because most investigations produce answers.
+
+Or at least they claim to.
+
+2MP produces something far more useful.
+
+An accounting.
+
+A ledger.
+
+A record of how uncertainty changed.
+
+Imagine we begin with:
+
+```yaml
+initial_hypotheses: 5
+```
+
+And after a week of work:
+
+```yaml
+eliminated: 3
+remaining: 2
+```
+
+Did we solve the mystery?
+
+Not necessarily.
+
+Did we make progress?
+
+Absolutely.
+
+Three entire explanations have been removed from consideration.
+
+The search space has collapsed.
+
+The world has become a little bit less mysterious.
+
+That is scientific progress.
+
+---
+
+# 7. Experiment Ranking
+
+Now suppose we have ten possible experiments.
+
+Should we run all ten?
+
+Probably not.
+
+Some experiments are expensive.
+
+Others tell us almost nothing.
+
+And so 2MP asks:
+
+> Which experiment produces the greatest increase in understanding for the smallest cost?
+
+Not because we dislike curiosity.
+
+Quite the opposite.
+
+Because curiosity is precious.
+
+And we should spend it wisely.
+
+---
+
+# 8. Philosophy
+
+The philosophy of 2MP can be summarized surprisingly simply.
+
+Be excited.
+
+Be rigorous.
+
+Be skeptical.
+
+And most importantly:
+
+**Be delighted when reality proves you wrong.**
+
+Because every eliminated explanation is one less place for the truth to hide.
+
+And if that doesn't make you excited...
+
+I don't know what will.
 
 <details>
-<summary>What to write in the ledger</summary>
+<summary>Install, try, and test 2MP</summary>
 
-Give each observation a stable ID and a source anchor such as an artifact and line, a revision and command result, or a run identifier. Keep failures, missing data, and inconclusive results with their limits.
+Add this repository's root as the `2mp` skill directory in an Agent Skills-compatible host. See the [skill instructions](SKILL.md) for setup and usage.
 
-Give a belief its own ID. Write what it claims, what it assumes, what it predicts, what would disconfirm it, and what would leave it inconclusive. Record scope and confidence. Keep earlier transitions and their conditions readable. After invalidation, support needs fresh evidence and validation needs a fresh passing check.
+> Use $2mp in Discovery mode. Suggest one cheap test to find out why one loaf rose higher.
 
-The [ledger guide](references/ledger.md) covers disputed, weakened, superseded, and other states with the same evidence-linked history. Use the [Markdown template](templates/ledger.md) or the optional [JSON schema](schemas/ledger.schema.json) when you need a durable record.
+- **Discovery** explores a concrete observation.
+- **Synthesis** connects findings to a conclusion or decision.
+- **Foundation** makes an unsettled question answerable.
+- **Dissertation** builds a full argument for a consequential conclusion.
+- **Pivot** preserves what you learned and changes course when an approach stalls.
+
+Run `python evals/check.py` with Python 3.10+ and `jsonschema` 4.x to check the example ledgers.
 
 </details>
 
-## 4. How much should we spend on the next answer?
+---
 
-The input comparison was cheap and could tell us whether it was worth tracing the engine. The short controlled repeat cost more and could resolve the mystery. A full replay would cost more still and tell us little about this particular spawn that the short repeat couldn't.
+# Conclusion
 
-<details>
-<summary>See how the checks ranked</summary>
+Many systems seek answers.
 
-| Order | Check | Prerequisite | Cost | Information gain | What it changes |
-| --- | --- | --- | --- | --- | --- |
-| 1 | Compare resolved inputs | Both runs have identifiable input dumps | Low | High | A mismatch tells us to fix the comparison before interpreting parity. |
-| 2 | Repeat the matched window | Matched seed, revision, starting state, settings, and capture conditions | Medium | High | A surviving difference warrants tracing the first differing event. |
-| Deferred | Replay the whole run | Matched inputs and a decision the window cannot settle | High | Low for wave 241 | Consider it if the decision depends on later waves or totals. |
+2MP seeks understanding.
 
-Low, medium, and high are ordinal judgments. Give their basis in the work required and the uncertainty the result could resolve. Prerequisites come first. Once a check is valid, pick the cheapest one that can distinguish the live explanations and affect the decision. If a check is blocked, name the missing prerequisite. A lone credible check earns a slot by explaining why it stands alone. The [ranking template](templates/ranking.md) leaves space for all of that.
+Many systems accumulate confidence.
 
-</details>
+2MP accumulates evidence.
 
-Here we stop when the matched window resolves the first difference or a missing prerequisite prevents a valid comparison. We hit the first condition. Try one last prediction anyway. How much would these runs earn by the end? Wave 241 is quiet now, and we have exactly zero measurements of later earnings. That is a new question with a different stopping rule.
+Many systems ask:
 
-## 5. Five ways to use 2MP
+> How can I prove this theory?
 
-<details>
-<summary>Match a mode to your question</summary>
+2MP asks:
 
-| Mode | Reach for it when | What to deliver |
-| --- | --- | --- |
-| **Discovery** | A concrete observation makes you ask why. | State the mystery, distinguish observations from beliefs, and suggest a check when it can help. A ledger and ranking are optional. |
-| **Synthesis** | You have findings and need a conclusion or decision. | Include a ledger. Rank checks when there's a real choice, or explain why a ranking doesn't apply. |
-| **Foundation** | The question, baseline, or comparison is unsettled. | Include a ledger, ranked checks, and the prerequisites for an answerable question. |
-| **Dissertation** | A consequential conclusion needs a complete argument. | Include a ledger and ranked checks. Connect method and evidence to claims, assumptions, and rivals. Give the limits, what would overturn the conclusion, and when to stop. |
-| **Pivot** | Your path lost support, spent its budget, or hit a stopping rule. | Include a ledger and ranked checks. Preserve observations, reopen affected beliefs, and pick the cheapest credible route toward the original decision. |
+> How can I break it?
 
-Use a named mode when requested. If a known missing null guard fails its existing regression, restore it and run the check. A good investigation can end before it begins.
+And if the theory survives?
 
-</details>
+Wonderful.
 
-## 6. Run your own episode
+If it doesn't?
 
-<details>
-<summary>Install, invoke, and verify</summary>
+Also wonderful.
 
-Add this repository's root as the `2mp` skill directory in an Agent Skills-compatible host. Try this prompt using your host's skill invocation.
+Because either way, we learn something.
 
-> Use $2mp in Discovery mode. Explain the first divergence in these two simulator runs. Show me one check that could distinguish the leading explanations.
+And that, fellow scholars, is what this is all about.
 
-The skill has no runtime dependencies. To verify the example ledgers, run `python evals/check.py` with Python 3.10+ and `jsonschema` 4.x. These checks cover format and evidence bookkeeping. Judge the quality of an explanation and the validity of its evidence in actual use.
+---
 
-[Skill instructions](SKILL.md) · [Worked example](references/matched-input-simulator.md) · [Optional handoffs](references/handoffs.md)
+**2MP — Two Minute Papers**
 
-</details>
+*Transform uncertainty into understanding.*
 
-We changed one number in a simulator and found a bug in the way we ask questions. How many other experiments have a hidden seed?
+*Success is not measured by confidence.*
 
-And as always, thank you for watching.
+*Success is measured by how much less wrong we are than we were yesterday.*
+
+**And as always, thank you for watching.**
 
 ---
 
